@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+
+# Databricks
+# Ignore local checkpoints and delta logs (output will be in DBFS, but just in case)
+checkpoints/
+delta/
+.dbc
+.DS_Store
+.ipynb_checkpoints
+
+# OS
+Thumbs.db
+*.log

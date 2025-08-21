@@ -1,0 +1,5 @@
+{
+  "input_path": "dbfs:/FileStore/streaming_demo/landing",
+  "output_path": "dbfs:/FileStore/streaming_demo/delta",
+  "checkpoint_path": "dbfs:/FileStore/streaming_demo/checkpoints"
+}

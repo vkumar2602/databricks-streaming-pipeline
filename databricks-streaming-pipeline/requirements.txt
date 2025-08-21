@@ -1,0 +1,4 @@
+
+# For local development and tests (not needed on Databricks)
+pyspark>=3.5.0
+pytest>=7.0.0
